@@ -20,7 +20,11 @@ lmis:
   sandbox-dev:
     save: '00:30'
   sandbox:
-    reset-database: '01:30'
+    reset-database:
+      time: '01:30'
+      enable-users:
+        - admin
+        - demo-semis
 
 e2e:
   analytics-43:
