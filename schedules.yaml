@@ -4,11 +4,19 @@ emis:
   training:
     save: '00:30'
   demo:
-    reset-database: '01:30'
+    reset-database:
+      time: '01:30'
+      enable-users:
+        - admin
+        - demo-semis
   training43:
     save: '00:30'
   demo43:
-    reset-database: '01:30'
+    reset-database:
+      time: '01:30'
+      enable-users:
+        - admin
+        - demo-semis
 
 climate:
   climate-demo:
@@ -20,11 +28,7 @@ lmis:
   sandbox-dev:
     save: '00:30'
   sandbox:
-    reset-database:
-      time: '01:30'
-      enable-users:
-        - admin
-        - demo-semis
+    reset-database: '01:30'
 
 e2e:
   analytics-43:
